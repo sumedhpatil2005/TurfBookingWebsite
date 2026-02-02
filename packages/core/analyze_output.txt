@@ -1,0 +1,2 @@
+[info] Library names are not necessary (C:\Users\sumed\Desktop\kickit\packages\core\lib\core.dart:1:9)
+[error] The function 'Calculator' isn't defined (C:\Users\sumed\Desktop\kickit\packages\core\test\core_test.dart:7:24)

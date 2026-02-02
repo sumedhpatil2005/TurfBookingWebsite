@@ -1,0 +1,6 @@
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (C:\Users\sumed\Desktop\kickit\apps\player\lib\features\game\presentation\games_screen.dart:45:76)
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (C:\Users\sumed\Desktop\kickit\apps\player\lib\features\game\presentation\games_screen.dart:45:106)
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (C:\Users\sumed\Desktop\kickit\apps\player\lib\features\turf\presentation\my_bookings_screen.dart:53:74)
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (C:\Users\sumed\Desktop\kickit\apps\player\lib\features\turf\presentation\slot_selection_widget.dart:103:47)
+[error] Expected to find '}' (C:\Users\sumed\Desktop\kickit\apps\player\lib\features\turf\presentation\turf_details_screen.dart:148:1)
+[error] The name 'MyApp' isn't a class (C:\Users\sumed\Desktop\kickit\apps\player\test\widget_test.dart:16:35)
